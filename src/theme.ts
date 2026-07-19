@@ -126,7 +126,7 @@ export function buildTheme(base: BaseColor, token: TokenColor, ui: UIColor, isDa
         DEFAULT: base.gray,
       },
       search: {
-        match_background: ui.backgroundEditorAlt,
+        match_background: parseColor(isDark ? "#eecfa0" : "#aa830e", isDark ? 0.4 : 0.3),
       },
       // All cursors must be setup, because Zed may internally depends on them!
       // Like the cursor when drag-and-drop the selection is using the 8th config 😅

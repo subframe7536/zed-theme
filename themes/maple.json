@@ -71,7 +71,7 @@
         "warning.background": "#eecfa04d",
         "tab.active_background": "#33415580",
         "unreachable": "#999999",
-        "search.match_background": "#232a39",
+        "search.match_background": "#eecfa066",
         "players": [
           {
             "cursor": "#8d9db4",
@@ -294,7 +294,7 @@
         "warning.background": "#aa830e4d",
         "tab.active_background": "#e1e7db80",
         "unreachable": "#808080",
-        "search.match_background": "#ffffff",
+        "search.match_background": "#aa830e4d",
         "players": [
           {
             "cursor": "#6e7e95",
