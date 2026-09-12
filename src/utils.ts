@@ -28,7 +28,22 @@ type ExpandDotKeys<T extends object> = {
     : ExpandDotKeys<GatherByPrefix<T, K>>
 }
 
-type UI = Omit<ExpandDotKeys<RemoveStringIndex<ThemeStyleContent>>, 'syntax'>
+// Zed v1.19.2 fields used by Maple but absent from the published v0.2.0 schema.
+type AdditionalThemeColors = {
+  'editor.hover_line_number'?: string | null
+  'search.active_match_background'?: string | null
+  'version_control.added'?: string | null
+  'version_control.deleted'?: string | null
+  'version_control.modified'?: string | null
+  'version_control.renamed'?: string | null
+  'version_control.conflict'?: string | null
+  'version_control.word_added'?: string | null
+  'version_control.word_deleted'?: string | null
+  'version_control.conflict_marker.ours'?: string | null
+  'version_control.conflict_marker.theirs'?: string | null
+}
+
+type UI = Omit<ExpandDotKeys<RemoveStringIndex<ThemeStyleContent> & AdditionalThemeColors>, 'syntax'>
 
 export function buildUI(themeDev: UI) {
   const theme: Record<string, any> = {}
