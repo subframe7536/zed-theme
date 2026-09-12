@@ -1,19 +1,19 @@
 {
   "name": "maple-theme",
-  "author": "subframe7536 <1667077010@qq.com>",
   "displayName": "Maple Theme",
-  "type": "module",
   "version": "0.1.9",
+  "private": true,
   "description": "A colorful Zed theme, support light or dark mode, with medium brightness and low saturation.",
+  "bugs": {
+    "url": "https://github.com/subframe7536/zed-theme-maple/issues"
+  },
   "license": "MIT",
+  "author": "subframe7536 <1667077010@qq.com>",
   "repository": {
     "type": "git",
     "url": "https://github.com/subframe7536/zed-theme-maple"
   },
-  "bugs": {
-    "url": "https://github.com/subframe7536/zed-theme-maple/issues"
-  },
-  "private": true,
+  "type": "module",
   "scripts": {
     "build": "bun src/index.ts",
     "dev": "bun --hot src/index.ts",
@@ -22,11 +22,11 @@
   },
   "devDependencies": {
     "@subframe7536/type-utils": "^0.2.0",
-    "@types/bun": "latest",
+    "@types/bun": "1.4.2",
     "@types/tinycolor2": "^1.4.6",
     "bumpp": "^10.2.2",
-    "json-schema-to-typescript": "^15.0.4",
+    "json-schema-to-typescript": "^16.0.0",
     "tinycolor2": "^1.6.0",
-    "typescript": "^5.9.2"
+    "typescript": "^7.0.2"
   }
 }
